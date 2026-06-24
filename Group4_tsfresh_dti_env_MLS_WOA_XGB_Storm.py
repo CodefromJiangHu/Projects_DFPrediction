@@ -279,6 +279,7 @@ if __name__ == '__main__':
         post_date_processing_for_predic(model, modelNmae, X_total_std, str_para_vary, flagSimle,
                                         df_totalyangben_environment)
 
+
     # 默认模式
     if flag_Defalt:
         # 获取默认模型
