@@ -1,0 +1,1 @@
+Note: In the above case files, the catchment units involved are all debris flow catchments recorded during the field investigation. After the heavy rainfall, we organized a field survey and clearly observed that debris flows occurred in these catchments during the intense rainfall event on August 20, 2019.

@@ -152,12 +152,12 @@ if __name__ == '__main__':
     flag_WOA = False
     flag_Defalt = False
     # 数据载入
-    df_totalyangben_environment = pd.read_excel('inputs/Final_Samples_2019Storm_082003_72.xlsx')
-    df_yangben_environment = pd.read_excel('inputs/Final_Samples_2019Storm_082003_72.xlsx')
+    df_totalyangben_environment = pd.read_excel('inputs/Case_Samples_2019Storm_082003_72.xlsx')
+    df_yangben_environment = pd.read_excel('inputs/Case_Samples_2019Storm_082003_72.xlsx')
     # 表行列号 初始化
-    row_size = 1543
+    row_size = df_totalyangben_environment.shape[0]
     colum_size = 22
-    yangben_row_size = 1543
+    yangben_row_size = df_yangben_environment.shape[0]
     yangben_colum_size = 22
     # 超参数初始化
     n_estimators_optimal, max_depth_optimal, learning_rate_optimal = int(337), int(30), round(0.0604,4)
